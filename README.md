@@ -64,5 +64,158 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-secuveri is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://secuveri.com
+Secuveri GmbH provides identity and age verification services from Switzerland, offering ID document and NFC chip checks, liveness detection, face matching, deepfake detection, and fraud prevention. Their platform stores data securely in the EU and supports customizable verification flows for businesses, with pricing tiers ranging from free to enterprise solutions.
+
+**Areas:** Identity Verification · Age Verification · KYC · Compliance · White-label · On-premise · NFC verification
+
+## secuveri on APIs.io
+
+Everything profiled for secuveri is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/secuveri-com/](https://apis.io/providers/secuveri-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [secuveri Age API](https://apis.io/apis/secuveri-com/secuveri-com-age-api/) — The Age API from secuveri, for age.
+- [secuveri Aml API](https://apis.io/apis/secuveri-com/secuveri-com-aml-api/) — The Aml API from secuveri, for aml.
+- [secuveri Audit Log API](https://apis.io/apis/secuveri-com/secuveri-com-audit-log-api/) — The Audit Log API from secuveri, for audit log.
+- [secuveri Content Credentials API](https://apis.io/apis/secuveri-com/secuveri-com-content-credentials-api/) — The Content Credentials API from secuveri, for content credentials.
+- [secuveri Documents API](https://apis.io/apis/secuveri-com/secuveri-com-documents-api/) — The Documents API from secuveri, for documents.
+- [secuveri Email API](https://apis.io/apis/secuveri-com/secuveri-com-email-api/) — The Email API from secuveri, for email.
+- [secuveri Face API](https://apis.io/apis/secuveri-com/secuveri-com-face-api/) — The Face API from secuveri, for face.
+- [secuveri Face Check API](https://apis.io/apis/secuveri-com/secuveri-com-face-check-api/) — The Face Check API from secuveri, for face check.
+- [secuveri Kyb API](https://apis.io/apis/secuveri-com/secuveri-com-kyb-api/) — The Kyb API from secuveri, for kyb.
+- [secuveri Lists API](https://apis.io/apis/secuveri-com/secuveri-com-lists-api/) — The Lists API from secuveri, for lists.
+- [secuveri Liveness API](https://apis.io/apis/secuveri-com/secuveri-com-liveness-api/) — The Liveness API from secuveri, for liveness.
+- [secuveri Proof Of Address API](https://apis.io/apis/secuveri-com/secuveri-com-proof-of-address-api/) — The Proof Of Address API from secuveri, for proof of address.
+- [secuveri Sessions API](https://apis.io/apis/secuveri-com/secuveri-com-sessions-api/) — The Sessions API from secuveri, for sessions.
+- [secuveri Verifications API](https://apis.io/apis/secuveri-com/secuveri-com-verifications-api/) — The Verifications API from secuveri, for verifications.
+- [secuveri Wallet Requests API](https://apis.io/apis/secuveri-com/secuveri-com-wallet-requests-api/) — The Wallet Requests API from secuveri, for wallet requests.
+- [secuveri Webhooks API](https://apis.io/apis/secuveri-com/secuveri-com-webhooks-api/) — The Webhooks API from secuveri, for webhooks.
+- [secuveri .well Known API](https://apis.io/apis/secuveri-com/secuveri-com-well-known-api/) — The .well Known API from secuveri, for .well known.
+- [secuveri Workflows API](https://apis.io/apis/secuveri-com/secuveri-com-workflows-api/) — The Workflows API from secuveri, for workflows.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Secuveri Com Webhooks](https://apis.io/asyncapis/secuveri-com/secuveri-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [secuveri Agentic Access](https://apis.io/agentic-access/secuveri-com/secuveri-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AmlScreening](https://apis.io/schemas/secuveri-com/secuveri-com-aml-screening/)
+- [CreateSession](https://apis.io/schemas/secuveri-com/secuveri-com-create-session/)
+- [DocumentVerification](https://apis.io/schemas/secuveri-com/secuveri-com-document-verification/)
+- [ProofOfAddressRead](https://apis.io/schemas/secuveri-com/secuveri-com-proof-of-address-read/)
+- [Session](https://apis.io/schemas/secuveri-com/secuveri-com-session/)
+- [WorkflowInput](https://apis.io/schemas/secuveri-com/secuveri-com-workflow-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Secuveri Com Context](https://apis.io/jsonld/secuveri-com/secuveri-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [secuveri API Rules](https://apis.io/rules/secuveri-com/secuveri-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [secuveri Authentication](https://apis.io/security/secuveri-com/secuveri-com-authentication/)
+- [secuveri Domain Security](https://apis.io/security/secuveri-com/secuveri-com-domain-security/)
+- [secuveri Vulnerability Disclosure](https://apis.io/security/secuveri-com/secuveri-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [secuveri Plans Pricing](https://apis.io/plans/secuveri-com/secuveri-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://secuveri.com)
+- [Documentation](https://app.secuveri.com/docs)
+- [Pricing](https://secuveri.com/pricing)
+- [Blog](https://secuveri.com/blog)
+- [Security](https://secuveri.com/security)
+- [Terms of service](https://secuveri.com/terms)
+- [Privacy policy](https://secuveri.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 60.7** — strong · rubric 0.34.0 · scored 2026-12-08
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 68.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 62.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/secuveri-com/](https://apis.io/providers/secuveri-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for secuveri: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/secuveri-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
